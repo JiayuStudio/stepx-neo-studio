@@ -1,5 +1,12 @@
 # StepX Neo Studio 1.2.3
 
+> [!IMPORTANT]
+> **许可更新｜MIT + No Claude（MITNC-1.0）**
+>
+> JIAYU STUDIO 对本项目自有且有权重新授权的内容采用 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) 作为重新发行的许可，范围包括经核实后重新发布的历史版本，不只限于今后开发的版本。请以每份发行包随附的许可文件为准。已依法取得的旧版副本仍适用取得时的许可，第三方组件继续适用各自的许可。
+>
+> **Licensing update:** MITNC-1.0 applies to newly issued copies of eligible JIAYU STUDIO material, including historical versions when reissued with the new license. This notice does not revoke existing grants or change third-party licenses.
+
 面向 STEPX Neo 的独立第三方客户端。包名 `studio.jiayu.neo`，Android 11 / API 30 以上，target SDK 36。
 
 ## 1.2.3 一键云端接力开发
@@ -179,9 +186,3 @@ API 只接受 HTTPS（测试构建仅对 localhost 有受控例外），不跟�
 - [DeepSeek API](https://api-docs.deepseek.com/api/create-chat-completion/)、[兼容模型名](https://api-docs.deepseek.com/zh-cn/)：协议与用量参考。
 - [Android-AdvancedWebView](https://github.com/delight-im/Android-AdvancedWebView)：MIT 的替代组件评估；本版没有引入其实现，避免为有限功能增加依赖。
 - 应用和文件夹图标由 imagegen 内置工具生成，提示见 `artwork/prompt.txt`；没有复用 Step 官方或上游图标。
-
-## 后续版本许可 / License for future releases
-
-自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
-
-Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
