@@ -179,3 +179,9 @@ API 只接受 HTTPS（测试构建仅对 localhost 有受控例外），不跟�
 - [DeepSeek API](https://api-docs.deepseek.com/api/create-chat-completion/)、[兼容模型名](https://api-docs.deepseek.com/zh-cn/)：协议与用量参考。
 - [Android-AdvancedWebView](https://github.com/delight-im/Android-AdvancedWebView)：MIT 的替代组件评估；本版没有引入其实现，避免为有限功能增加依赖。
 - 应用和文件夹图标由 imagegen 内置工具生成，提示见 `artwork/prompt.txt`；没有复用 Step 官方或上游图标。
+
+## 后续版本许可 / License for future releases
+
+自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
+
+Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
